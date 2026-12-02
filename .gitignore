@@ -1,0 +1,33 @@
+# Local opam switch (rebuild with: opam switch create . ocaml-base-compiler.5.5.2)
+_opam/
+
+# Dune build output
+_build/
+*.install
+
+# Compiler artifacts (from running ocamlc/ocamlopt directly)
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.cmt
+*.cmti
+*.o
+*.a
+*.obj
+*.lib
+*.exe
+*.out
+
+# Advent of Code puzzle inputs (the author asks that these not be shared publicly)
+input*.txt
+
+# Editor and OS clutter
+.vscode/
+.merlin
+*.swp
+*~
+.DS_Store
+Thumbs.db
